@@ -1,2 +1,2 @@
 # PhyLatex
-PhyLtex
+PhyLatex
